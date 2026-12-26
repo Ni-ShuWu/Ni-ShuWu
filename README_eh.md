@@ -1,31 +1,39 @@
-[中文](README.md) | **English**
+<p align="right">
+  <a href="README.md">中文</a> · <strong>English</strong>
+</p>
 
-# **Hi, I'm ShuWu**
-- Aliases: **Ni-ShuWu, Chiyan-ShuWu**
+<img src="assets/shuwu.svg" width="100%" alt="ShuWu and a little hexagon under the stars">
 
-<div align="center">
-    <img height="170px" src="https://readme-omega.vercel.app/api?username=Ni-ShuWu" />
-    <img height="170px"
-        src="https://readme-omega.vercel.app/api/top-langs/?username=Ni-ShuWu&layout=compact&langs_count=8" />
-    <img src="https://readme-streak-stats-tau.vercel.app/?user=Ni-ShuWu&theme=vue&hide_border=true&short_numbers=true"
-        alt="GitHub Streak" />
-</div>
+# Hi, I'm ShuWu 👋
 
-[![Tokens Stats](https://tokens.ci/api/embed/Ni-ShuWu/svg?graph=1&today=1&tokens=full&cost=full)](https://tokens.ci/u/Ni-ShuWu)
+My skill chart is a neat little hexagon. Emphasis on **little**. I make whatever I feel like and occasionally write about it on [my blog](https://nishuwu.vip).
 
-- Blog: https://nishuwu.vip
-- Projects I'm involved in:
-  - [Shu'an Rhein Bot (术谙莱茵bot)](https://bot.shuwukelai.vip/)
-- My social accounts:
-  - [QQ](https://qm.qq.com/q/R5gn5yE7GQ)
-  > If the link doesn't open, search for 1830688964, or copy the link and open it in QQ.
-  - [bilibili](https://space.bilibili.com/3493120345901328)
-- My chat groups:
-  - [QQ group - ShuWu's Little Tavern (术无的小酒馆)](https://qm.qq.com/q/XMQJvBsQcS)
-  - [Discord - ShuWu's Little Tavern (术无的小酒馆)](https://discord.gg/tqXzZtpvEe)
-- Contact email
-  - [shuwu41782459@outlook.com](https://shuwu41782459@outlook.com)
-  - [shuwu41782459@gmail.com](https://shuwu41782459@gmail.com)
-  - [shuwu41782459@qq.com](https://shuwu41782459@qq.com)
+You might know me as **Ni-ShuWu** or **Chiyan-ShuWu**. I have one more alias… but you’ll have to guess that one.
 
-# Also, ShuWu is a total **baka**
+## Projects I work on
+
+- **[Shuan & LaiYin Bot](https://bot.shuwukelai.vip/)** · Two bots for your group chat. Ask Shuan for your class schedule, leave moderation to LaiYin, or chat with either of them.
+- **[At-Pet](https://www.atpet.org/)** · A desktop pet that shows you what your AI coding agent is doing and lets you know when it needs your permission.
+
+Feel free to poach our teammates. (Kidding!)
+
+## GitHub activity
+
+<p align="center">
+  <img width="440" src="https://readme-omega.vercel.app/api?username=Ni-ShuWu&show_icons=true&hide_border=true&bg_color=0D2033&title_color=79E6CE&text_color=DCEBF5&icon_color=79E6CE&border_radius=10" alt="ShuWu’s GitHub stats">
+  <img width="290" src="https://readme-omega.vercel.app/api/top-langs/?username=Ni-ShuWu&layout=compact&langs_count=8&hide_border=true&bg_color=0D2033&title_color=79E6CE&text_color=DCEBF5&icon_color=79E6CE&border_radius=10" alt="Most used languages">
+</p>
+
+<details>
+  <summary>Contribution streak and token usage</summary>
+  <p align="center">
+    <img src="https://readme-streak-stats-tau.vercel.app/?user=Ni-ShuWu&theme=vue&hide_border=true&short_numbers=true&background=0D2033&ring=79E6CE&fire=FFD889&currStreakNum=DCEBF5&sideNums=DCEBF5&currStreakLabel=79E6CE&sideLabels=79E6CE&dates=B3C9DB" alt="GitHub contribution streak">
+  </p>
+  <p align="center">
+    <a href="https://tokens.ci/u/Ni-ShuWu">
+      <img src="https://tokens.ci/api/embed/Ni-ShuWu/svg?graph=1&today=1&tokens=full&cost=full" alt="ShuWu’s token usage and cost">
+    </a>
+  </p>
+</details>
+
+<p align="center"><sub>Oh, and ShuWu is a total <strong>baka</strong>.</sub></p>

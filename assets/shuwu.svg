@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="224" viewBox="0 0 480 112">
+  <title>ShuWu</title>
+  <desc>A little mint hexagon watches the stars above a mountain lake.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#0d1933"/>
+      <stop offset=".48" stop-color="#204966"/>
+      <stop offset=".78" stop-color="#60c8bd"/>
+      <stop offset="1" stop-color="#acebd6"/>
+    </linearGradient>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#63c9be"/>
+      <stop offset="1" stop-color="#174460"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#4affcf" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#4affcf" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="480" height="112" rx="7"/></clipPath>
+    <path id="star" d="M0-3h1v2h1v1h2v1H2v1H1v2H0V2h-1V1h-2V0h2v-1h1z"/>
+    <path id="pine" d="M-1 0h2v3h1v3h2v2H2v2h2v2h2v2H3v2h2v2h2v2h-6v4h-2v-4h-6v-2h2v-2h2v-2h-3v-2h2v-2h2V8h-2V6h2V3h1z"/>
+    <g id="grove">
+      <use xlink:href="#pine" x="0" y="6"/>
+      <use xlink:href="#pine" transform="translate(10 0) scale(1.25)"/>
+      <use xlink:href="#pine" x="19" y="8"/>
+      <use xlink:href="#pine" transform="translate(27 12) scale(.75)"/>
+    </g>
+    <path id="u" d="M0 0h2v6h3V0h2v7H6v1H1V7H0z"/>
+    <g id="word">
+      <path d="M1 0h6v2H2v1h4v1h1v3H6v1H0V6h5V5H1V4H0V1h1z"/>
+      <path d="M9 0h2v3h3V0h2v8h-2V5h-3v3H9z"/>
+      <use xlink:href="#u" x="18"/>
+      <path d="M27 0h2v6h1V3h2v3h1V0h2v7h-1v1h-3V7h-1v1h-2V7h-1z"/>
+      <use xlink:href="#u" x="37"/>
+    </g>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="480" height="112" fill="url(#sky)"/>
+    <g fill="#b7f6ed">
+      <path d="M12 33h1v1h-1zM29 13h2v2h-2zM63 22h1v1h-1zM94 11h1v1h-1zM148 25h1v1h-1zM164 8h1v1h-1zM192 17h2v2h-2zM213 28h1v1h-1zM236 10h1v1h-1zM260 43h2v2h-2zM281 17h1v1h-1zM314 31h1v1h-1zM336 11h2v2h-2zM362 27h1v1h-1zM386 10h1v1h-1zM409 38h1v1h-1zM455 14h1v1h-1zM467 42h2v2h-2z"/>
+      <use xlink:href="#star" x="24" y="52"/>
+      <use xlink:href="#star" x="121" y="17"/>
+      <use xlink:href="#star" x="248" y="23"/>
+      <use xlink:href="#star" x="325" y="52"/>
+      <use xlink:href="#star" x="436" y="25"/>
+    </g>
+    <path fill="#7ad7dd" opacity=".55" d="M276 39h5v-2h5v-2h5v-2h5v-2h5v-2h5v1h-5v2h-5v2h-5v2h-5v2h-5v2h-5z"/>
+    <use xlink:href="#star" x="275" y="40" fill="#fff5be"/>
+
+    <!-- Distant ridges and the lake -->
+    <path fill="#38728a" d="M0 55h14v4h9v5h15v4h21v6h25v5h87v-3h22v-4h17v-4h13v-5h9v-5h8v-4h6v5h7v6h9v4h12v-4h12v-5h8v-5h6v-5h5v5h6v5h7v5h11v4h20v9h131v14H0z"/>
+    <path fill="#74babd" d="M286 60h8v-5h6v-5h5v5h6v5h7v5h-7v-3h-6v-4h-4v4h-6v3h-9z"/>
+    <path fill="#22506b" d="M0 43h6v6h9v7h8v6h10v5h12v5h16v4h27v5h86v-3h36v-3h15v-4h10v-4h6v4h8v4h10v4h14v3h21v-3h9v-4h10v-4h9v-4h10v-3h12v-4h16v-4h120v38H0z"/>
+    <path fill="url(#lake)" d="M0 85h480v27H0z"/>
+    <path fill="#bcfbe1" d="M232 86h61v1h-61zM268 89h17v1h-17zM248 91h19v1h-19zM277 93h23v1h-23zM234 96h28v1h-28zM269 99h13v1h-13zM257 104h11v1h-11z"/>
+    <path fill="#22617b" d="M175 88h54v1h-54zM207 93h32v1h-32zM286 97h34v2h-34zM215 101h35v1h-35zM281 105h27v1h-27z"/>
+
+    <!-- Near shore -->
+    <g fill="#13364e">
+      <use xlink:href="#grove" x="31" y="63"/>
+      <use xlink:href="#grove" x="69" y="66"/>
+      <use xlink:href="#grove" transform="translate(118 73) scale(.75)"/>
+      <use xlink:href="#grove" transform="translate(332 68) scale(-.75 .75)"/>
+      <path d="M0 78h56v4h45v3h46v3h25v3h22v2h-54v8H0zM480 75H348v5h-18v4h-15v3h-15v2h180z"/>
+    </g>
+    <g fill="#0b1c32">
+      <use xlink:href="#grove" transform="translate(2 52) scale(1.5)"/>
+      <use xlink:href="#grove" transform="translate(43 78) scale(1.25)"/>
+      <use xlink:href="#grove" transform="translate(483 34) scale(-2.5 2.5)"/>
+      <use xlink:href="#grove" transform="translate(441 58) scale(-1.25 1.25)"/>
+      <path d="M0 80h45v7h37v5h34v4h42v4h25v4h25v4h21v4H0zM480 76h-55v2h-17v3h-55v3h-13v4h-9v5h-12v5h-9v6h-14v4h-9v4h193z"/>
+    </g>
+    <path fill="#33837e" d="M310 98h9v-5h12v-5h9v-4h13v-3h55v-3h13v3h-10v3h-54v3h-14v4h-9v4h-13v5h-11z"/>
+
+    <!-- The little hexagon -->
+    <circle cx="378" cy="58" r="55" fill="url(#glow)"/>
+    <g transform="translate(355 39)">
+      <path fill="#14716f" d="M11 0h24v4h3v5h3v5h3v5h3v8h-3v5h-3v5h-3v4h-3v3H11v-3H8v-4H5v-5H2v-5h-3v-8h3v-5h3V9h3V4h3z"/>
+      <path fill="#79ebca" d="M12 0h22v4h3v5h3v5h3v5h3v5h-3v5h-3v5h-3v4h-3v3H12v-3H9v-4H6v-5H3v-5H0v-5h3v-5h3V9h3V4h3z"/>
+      <path fill="#defff1" d="M12 0h22v3H14v3h-3v5H8v5H5v5H0v-2h3v-5h3V9h3V4h3z"/>
+      <path fill="#123450" d="M10 16h4v7h-4zM27 16h4v7h-4zM17 23h2v2h3v-2h2v3h-2v1h-3v-1h-2z"/>
+      <path fill="#ff9d99" d="M6 24h6v3H6zM29 24h6v3h-6z"/>
+      <path fill="#79ebca" d="M22 0v-5h-5v-2h-3v-5h7v2h3v5h2v-5h3v-3h7v5h-3v3h-6v5z"/>
+    </g>
+    <g fill="#ffe9a1">
+      <use xlink:href="#star" x="346" y="41"/>
+      <use xlink:href="#star" x="410" y="54"/>
+      <path d="M336 72h2v2h-2zM424 67h2v2h-2zM102 89h2v2h-2zM41 79h2v2h-2z"/>
+    </g>
+
+    <g transform="translate(51 34) scale(4)">
+      <use xlink:href="#word" y="1" fill="#112740"/>
+      <use xlink:href="#word" y=".5" fill="#5bc6b5"/>
+      <use xlink:href="#word" fill="#edfff9"/>
+    </g>
+  </g>
+</svg>
